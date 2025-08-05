@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:saddle",
+    "minecraft:leather_helmet"
+  ],
+  "result": {
+    "count": 1,
+    "id": "applesplusplus:saddelmet"
+  }
+}

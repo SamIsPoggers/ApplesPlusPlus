@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:carrot",
+    "M": "applesplusplus:apple_nugget"
+  },
+  "pattern": [
+    "MMM",
+    "MAM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "applesplusplus:red_carrot"
+  }
+}

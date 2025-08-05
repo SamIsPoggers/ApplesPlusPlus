@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "applesplusplus:apple_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "applesplusplus:apple_nugget"
+  }
+}
