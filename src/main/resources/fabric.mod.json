@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "applesplusplus",
+  "version": "${version}",
+
+  "name": "ApplesPlusPlus",
+  "description": "adds way too many apples.",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/applesplusplus/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": ["io.github.samispoggers.applesplusplus.client.ApplesPlusPlusDataGenerator"],
+    "client": ["io.github.samispoggers.applesplusplus.client.ApplesPlusPlusClient"],
+    "main": ["io.github.samispoggers.applesplusplus.ApplesPlusPlus"]
+  },
+
+  "mixins": [
+    "applesplusplus.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
